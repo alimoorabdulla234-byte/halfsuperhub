@@ -1,0 +1,7 @@
+# Half Super Hub
+
+**Loadstring:**
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/alimoorabdulla234-byte/halfsuperhub/main/halfsuperhub.lua"))()
+```
